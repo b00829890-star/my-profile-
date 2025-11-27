@@ -1,0 +1,105 @@
+/* ----------------------------------------------------
+   1. GLOBAL STYLES
+   Basic setup for the whole page (fonts, colors)
+---------------------------------------------------- */
+body {
+  /* Light grey background to make white cards pop */
+  background-color: #F4F4F4; 
+  /* Standard modern font */
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  color: #333; /* Dark grey text is easier to read than black */
+  line-height: 1.6; /* Increases space between lines of text */
+  margin: 0; /* Removes default browser white borders */
+}
+
+/* ----------------------------------------------------
+   2. LAYOUT & CONTAINER
+   Centers the content on the screen
+---------------------------------------------------- */
+.container {
+  /* Sets the width of your content area */
+  width: 700px; 
+  /* Centers the container: Top/Bottom=40px, Left/Right=Auto */
+  margin: 40px auto; 
+}
+
+/* Responsive Fix: If screen is smaller than 700px (like a phone), 
+   make the container fill the screen */
+@media (max-width: 760px) {
+  .container {
+    width: 95%;
+  }
+}
+
+/* ----------------------------------------------------
+   3. CARDS
+   The white boxes containing your sections
+---------------------------------------------------- */
+.card-white {
+  background-color: white;
+  padding: 40px; /* Internal spacing so text doesn't touch edges */
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  border-radius: 4px; /* Rounded corners */
+  margin-bottom: 20px; /* Space between the different cards */
+  text-align: center; /* Centers text and images inside the card */
+}
+
+/* ----------------------------------------------------
+   4. IMAGES
+---------------------------------------------------- */
+.img-circle {
+  border-radius: 50%; /* Makes the image a perfect circle */
+  object-fit: cover; /* Ensures image isn't squashed if original isn't square */
+  border: 3px solid #f0f0f0; /* Optional: adds a small border around profile pic */
+}
+
+/* ----------------------------------------------------
+   5. TYPOGRAPHY
+   Styling headers and links
+---------------------------------------------------- */
+h1, h2 {
+  font-family: 'Georgia', serif; /* Optional: different font for headers */
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+a {
+  text-decoration: none; /* Removes underline */
+  color: #333;
+  transition: color 0.3s ease; /* Smooth hover animation */
+}
+
+a:hover {
+  color: #6B72E1; /* Changes color when you mouse over */
+}
+
+/* ----------------------------------------------------
+   6. LISTS (Social Media)
+---------------------------------------------------- */
+.list-inline {
+  list-style: none; /* Removes bullet points */
+  padding-left: 0; /* Removes default indentation */
+}
+
+.list-inline li {
+  display: inline-block; /* Makes items sit side-by-side */
+  padding: 0px 15px; /* Spacing between the icons */
+}
+
+/* Font Awesome Icon styling */
+.list-inline i {
+  font-size: 40px; /* Makes icons larger */
+  color: #bcbcbc; /* Light grey default color */
+}
+
+.list-inline i:hover {
+  color: #0077b5; /* LinkedIn Blue on hover */
+}
